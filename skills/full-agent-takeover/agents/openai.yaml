@@ -1,0 +1,7 @@
+interface:
+  display_name: "尚方宝剑"
+  short_description: "最高权限下自主接管任务，权限不足或触发审批即收剑藏锋"
+  default_prompt: "Use $full-agent-takeover to take over this task, choose the best route, and drive it to verified completion."
+
+policy:
+  allow_implicit_invocation: false
